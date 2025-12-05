@@ -1,0 +1,9 @@
+local Players = game:GetService("Players")
+local player = Players.LocalPlayer
+
+player.CharacterAdded:Connect(function(char)
+    local humanoid = char:WaitForChild("Humanoid")
+
+    -- Choose a speed between 20 and 40
+    humanoid.WalkSpeed = math.random(20, 40)
+end)
